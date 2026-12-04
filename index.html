@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aquinas Scripture Database</title>
-<meta name="description" content="Every place Thomas Aquinas cites a verse of Scripture, searchable by book, chapter and verse in NAB or Vulgate numbering.">
+<meta name="description" content="Where Thomas Aquinas uses Scripture: citations searchable by book, chapter and verse in NAB or Vulgate numbering.">
 <style>
 :root {
   --bg: #fbfaf7; --surface: #ffffff; --text: #1f1d1a; --muted: #6b665e; --line: #e3dfd6;
@@ -110,13 +110,13 @@ footer { margin: 48px 0 40px; color: var(--muted); font: 13px/1.5 var(--sans); b
 
 <header class="wrap">
   <h1>The Aquinas Scripture Database</h1>
-  <p class="sub">Every place Thomas Aquinas cites a verse of Scripture: <span id="count">13,645</span> citations.</p>
+  <p class="sub">A place to see where Aquinas uses Scripture: <span id="count">13,645</span> citations so far.</p>
 </header>
 
 <main class="wrap">
   <div class="tabs" role="tablist">
     <button type="button" role="tab" id="tab-s" aria-selected="true" aria-controls="pane-s">Search by Scripture</button>
-    <button type="button" role="tab" id="tab-a" aria-selected="false" aria-controls="pane-a">Search by Aquinas</button>
+    <button type="button" role="tab" id="tab-a" aria-selected="false" aria-controls="pane-a">Search by Work</button>
   </div>
   <section class="search" id="pane-s" role="tabpanel" aria-labelledby="tab-s">
     <div id="form" class="searchrow" role="search">
@@ -157,7 +157,7 @@ footer { margin: 48px 0 40px; color: var(--muted); font: 13px/1.5 var(--sans); b
 
     <h2>Hints and Limitations</h2>
     <ul>
-      <li>To go the other way, choose “Search by Aquinas”: pick a work and a range of questions (or distinctions, or chapters) to see every Scripture citation in that stretch of text. Click any reference to see all the other places Aquinas cites it.</li>
+      <li>To go the other way, choose “Search by Work”: pick a work and a range of questions (or distinctions, or chapters) to see every Scripture citation in that stretch of text. Click any reference to see all the other places Aquinas cites it.</li>
       <li>For more inclusive lists, begin with just book and chapter (Genesis 1 instead of Genesis 1:1). Sometimes Aquinas references sections of a chapter, rather than a specific verse, so you may find extra citations this way.</li>
       <li>I chose to list the locations of the citations down to the article level, but not to the objection/response level, which would have been a coding nightmare and slowed down data input. But a quick skim of the text should help you locate the scripture citation pretty quickly.</li>
       <li>If a verse appears more than once in an article, it is listed once, with the number of times in brackets, e.g. (×2). Read through the whole article to find each use.</li>
