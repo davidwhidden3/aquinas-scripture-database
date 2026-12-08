@@ -35,7 +35,10 @@ a { color: var(--accent); }
 ins.draft { text-decoration: none; background: var(--draft-bg); border-bottom: 1px dashed var(--draft); }
 .draft-tag { font: 600 11px/1 var(--sans); letter-spacing: .04em; text-transform: uppercase; color: var(--draft); border: 1px solid var(--draft); border-radius: 3px; padding: 2px 4px; vertical-align: 2px; margin-left: 6px; }
 
-header.wrap { padding-top: 36px; padding-bottom: 4px; }
+header.wrap { padding-top: 14px; padding-bottom: 4px; }
+.topnav { text-align: right; font: 14px/1.4 var(--sans); margin: 0 0 14px; }
+.topnav a { text-decoration: none; }
+.topnav a:hover { text-decoration: underline; }
 h1 { font-weight: 600; font-size: 34px; line-height: 1.15; margin: 0 0 6px; letter-spacing: -.01em; }
 .sub { color: var(--muted); margin: 0; font-size: 17px; }
 
@@ -117,6 +120,7 @@ footer { margin: 48px 0 40px; color: var(--muted); font: 13px/1.5 var(--sans); b
 <body>
 
 <header class="wrap">
+  <nav class="topnav"><a href="about.html">About this project</a></nav>
   <h1>The Aquinas Scripture Database</h1>
   <p class="sub">A place to see where Aquinas uses Scripture: <span id="count">13,645</span> citations so far.</p>
 </header>
